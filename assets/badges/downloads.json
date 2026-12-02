@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "repo": "ilyaux/Eve-flipper",
-  "generated_at": "2026-12-01T02:25:20.780Z",
+  "generated_at": "2026-12-02T02:51:33.444Z",
   "latest_release": "v1.6.14",
-  "total_downloads": 3126,
-  "current_github_total": 3126,
+  "total_downloads": 3134,
+  "current_github_total": 3134,
   "active_asset_count": 334,
   "archived_asset_count": 0,
   "clone_stats": {
@@ -1354,13 +1354,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 32,
-      "github_download_count": 32,
+      "download_count": 34,
+      "github_download_count": 34,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/eve-flipper-desktop-linux-amd64",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:09Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-11-30T08:35:49.011Z"
+      "last_seen_at": "2026-12-02T02:51:33.444Z"
     },
     {
       "id": "481914716",
@@ -1368,13 +1368,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 9,
-      "github_download_count": 9,
+      "download_count": 11,
+      "github_download_count": 11,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/eve-flipper-desktop-linux-arm64",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:09Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-11-30T08:35:49.011Z"
+      "last_seen_at": "2026-12-02T02:51:33.444Z"
     },
     {
       "id": "481914710",
@@ -1382,13 +1382,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 249,
-      "github_download_count": 249,
+      "download_count": 252,
+      "github_download_count": 252,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/eve-flipper-desktop-windows-amd64.exe",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:09Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-12-01T02:25:20.780Z"
+      "last_seen_at": "2026-12-02T02:51:33.444Z"
     },
     {
       "id": "481914704",
@@ -1452,13 +1452,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 63,
-      "github_download_count": 63,
+      "download_count": 64,
+      "github_download_count": 64,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/eve-flipper-web-windows-amd64.exe",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:09Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-12-01T02:25:20.780Z"
+      "last_seen_at": "2026-12-02T02:51:33.444Z"
     },
     {
       "id": "481914707",
