@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "repo": "ilyaux/Eve-flipper",
-  "generated_at": "2026-12-18T05:31:41.925Z",
+  "generated_at": "2026-12-18T22:06:55.777Z",
   "latest_release": "v1.6.14",
-  "total_downloads": 3261,
-  "current_github_total": 3261,
+  "total_downloads": 3262,
+  "current_github_total": 3262,
   "active_asset_count": 334,
   "archived_asset_count": 0,
   "clone_stats": {
@@ -1424,13 +1424,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 36,
-      "github_download_count": 36,
+      "download_count": 37,
+      "github_download_count": 37,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/eve-flipper-web-linux-amd64",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:09Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-12-17T22:11:57.349Z"
+      "last_seen_at": "2026-12-18T22:06:55.777Z"
     },
     {
       "id": "481914705",
