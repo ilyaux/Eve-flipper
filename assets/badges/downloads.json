@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "repo": "ilyaux/Eve-flipper",
-  "generated_at": "2026-12-18T22:06:55.777Z",
+  "generated_at": "2026-12-19T05:23:12.739Z",
   "latest_release": "v1.6.14",
-  "total_downloads": 3262,
-  "current_github_total": 3262,
+  "total_downloads": 3264,
+  "current_github_total": 3264,
   "active_asset_count": 334,
   "archived_asset_count": 0,
   "clone_stats": {
@@ -1382,13 +1382,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 269,
-      "github_download_count": 269,
+      "download_count": 270,
+      "github_download_count": 270,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/eve-flipper-desktop-windows-amd64.exe",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:09Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-12-17T22:11:57.349Z"
+      "last_seen_at": "2026-12-19T05:23:12.739Z"
     },
     {
       "id": "481914704",
@@ -1466,13 +1466,13 @@
       "tag_name": "v1.6.14",
       "release_id": "356221636",
       "state": "active",
-      "download_count": 54,
-      "github_download_count": 54,
+      "download_count": 55,
+      "github_download_count": 55,
       "browser_download_url": "https://github.com/ilyaux/Eve-flipper/releases/download/v1.6.14/SHA256SUMS.txt",
       "created_at": "2026-07-19T00:13:07Z",
       "updated_at": "2026-07-19T00:13:07Z",
       "first_seen_at": "2026-07-19T00:13:22.823Z",
-      "last_seen_at": "2026-12-18T05:31:41.925Z"
+      "last_seen_at": "2026-12-19T05:23:12.739Z"
     },
     {
       "id": "463242745",
